@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="UML" nsURI="platform:/resource/tp2/model/UML.core" nsPrefix="platform:/resource/tp2/model/UML.core">
+  <eClassifiers xsi:type="ecore:EClass" name="UMLElement"/>
+  <eClassifiers xsi:type="ecore:EClass" name="UMLDiagram"/>
+  <eClassifiers xsi:type="ecore:EClass" name="UMLAttribut"/>
+  <eClassifiers xsi:type="ecore:EClass" name="UMLClasse"/>
+</ecore:EPackage>

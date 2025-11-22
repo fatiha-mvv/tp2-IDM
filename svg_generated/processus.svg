@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="320" xmlns="http://www.w3.org/2000/svg" style="background:#f8f9fa">
+  <defs>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <circle cx="100" cy="160" r="42" fill="#1abc9c" stroke="#2c3e50" stroke-width="3"/>
+  <text x="100" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Start</text>
+  <path d="M142,160 Q205,105 240,160" stroke="#2c3e50" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="240" y="125" width="140" height="70" rx="16" fill="#f1c40f" stroke="#2c3e50" stroke-width="3"/>
+  <text x="310" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">A</text>
+  <path d="M380,160 Q415,105 450,160" stroke="#2c3e50" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="450" y="125" width="140" height="70" rx="16" fill="#f1c40f" stroke="#2c3e50" stroke-width="3"/>
+  <text x="520" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">B</text>
+  <path d="M590,160 Q625,105 660,160" stroke="#2c3e50" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="660" y="125" width="140" height="70" rx="16" fill="#f1c40f" stroke="#2c3e50" stroke-width="3"/>
+  <text x="730" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">C</text>
+  <path d="M800,160 Q835,105 870,160" stroke="#2c3e50" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="870" y="125" width="140" height="70" rx="16" fill="#f1c40f" stroke="#2c3e50" stroke-width="3"/>
+  <text x="940" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">D</text>
+  <path d="M1010,160 Q1045,105 1108,160" stroke="#2c3e50" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <circle cx="1150" cy="160" r="42" fill="#e74c3c" stroke="#2c3e50" stroke-width="3"/>
+  <text x="1150" y="166" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">End</text>
+</svg>
